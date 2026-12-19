@@ -1,0 +1,118 @@
+Enum club_role {
+  member
+  admin
+}
+
+Enum sex {
+  M
+  F
+}
+
+Enum surface {
+  road
+  track
+  trail
+  cross
+}
+
+Enum reg_status {
+  requested
+  confirmed
+  cancelled
+  finished
+  dnf
+  dns
+}
+
+Table users {
+  id            bigint      [pk, increment]
+  email         text        [not null, unique]
+  password_hash text        [not null]
+  role          club_role   [not null, default: 'member']
+  created_at    timestamptz [not null, default: `now()`]
+}
+
+Table athletes {
+  id         bigint [pk, increment]
+  user_id    bigint [unique]
+  full_name  text   [not null]
+  birth_date date   [not null]
+  sex        sex    [not null]
+  joined_on  date   [not null]
+  left_on    date
+}
+
+Table events {
+  id                 bigint  [pk, increment]
+  name               text    [not null]
+  event_date         date    [not null]
+  location           text    [not null, default: '']
+  distance_m         int     [not null]
+  surface            surface [not null]
+  elevation_gain_m   int     [not null, default: 0]
+  is_record_eligible boolean [not null, default: true]
+
+  indexes {
+    (name, event_date, distance_m) [unique]
+  }
+}
+
+Table event_registrations {
+  id         bigint      [pk, increment]
+  event_id   bigint      [not null]
+  athlete_id bigint      [not null]
+  status     reg_status  [not null, default: 'requested']
+  bib_number text
+  created_at timestamptz [not null, default: `now()`]
+
+  indexes {
+    (event_id, athlete_id) [unique]
+  }
+}
+
+Table results {
+  id              bigint      [pk, increment]
+  registration_id bigint      [not null, unique]
+  finish_time     interval    [not null]
+  place_overall   int
+  is_verified     boolean     [not null, default: false]
+  created_at      timestamptz [not null, default: `now()`]
+}
+
+Table club_records {
+  id          bigint   [pk, increment]
+  distance_m  int      [not null]
+  surface     surface  [not null]
+  sex         sex      [not null]
+  result_id   bigint   [not null]
+  record_time interval [not null]
+  set_on      date     [not null]
+  is_current  boolean  [not null, default: true]
+  ratified_by bigint   [not null]
+
+  indexes {
+    (distance_m, surface, sex) [note: 'Уникален при is_current = true']
+  }
+}
+
+Table membership_applications {
+  id           bigint      [pk, increment]
+  user_id      bigint      [not null]
+  full_name    text        [not null]
+  birth_date   date        [not null]
+  sex          sex         [not null]
+  status       text        [not null, default: 'pending']
+  submitted_at timestamptz [not null, default: `now()`]
+
+  indexes {
+    user_id [note: 'Уникален при status = pending']
+  }
+}
+
+Ref: users.id - athletes.user_id
+Ref: membership_applications.user_id > users.id
+Ref: event_registrations.event_id > events.id
+Ref: event_registrations.athlete_id > athletes.id
+Ref: event_registrations.id - results.registration_id
+Ref: club_records.result_id > results.id
+Ref: club_records.ratified_by > users.id

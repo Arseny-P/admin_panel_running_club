@@ -1,0 +1,57 @@
+.fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 12px;
+  width: min(100%, 48rem);
+}
+
+.fields > label,
+.fields > div,
+.picker {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.picker {
+  width: min(100%, 28rem);
+}
+
+.fields input,
+.fields select,
+.picker select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 6px;
+  background: var(--g-color-base-background);
+  color: var(--g-color-text-primary);
+  font: inherit;
+}
+
+.fields :focus-visible,
+.picker :focus-visible,
+.checkbox input:focus-visible {
+  outline: 2px solid var(--g-color-line-focus);
+  outline-offset: 1px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.table {
+  overflow-x: auto;
+}

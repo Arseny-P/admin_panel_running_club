@@ -1,0 +1,32 @@
+@font-face {
+  font-family: 'Roboto';
+  src: url('./fonts/roboto/roboto.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+html {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--g-color-base-background);
+}
+
+.g-root {
+  --g-font-family-sans: 'Roboto', 'Inter', Arial, sans-serif;
+
+  --g-border-radius-xs: 2px;
+  --g-border-radius-s: 2px;
+  --g-border-radius-m: 3px;
+  --g-border-radius-l: 4px;
+  --g-border-radius-xl: 5px;
+}

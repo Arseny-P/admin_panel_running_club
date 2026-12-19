@@ -1,0 +1,14 @@
+.search {
+  width: 280px;
+  max-width: 100%;
+}
+
+.searchIcon {
+  margin-inline-start: 8px;
+  color: var(--g-color-text-secondary);
+}
+
+.tableCard {
+  padding: 4px 12px;
+  overflow-x: auto;
+}
