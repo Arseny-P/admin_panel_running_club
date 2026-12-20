@@ -53,3 +53,11 @@ PostgreSQL создаёт индексы для первичных ключей 
 - `npm run dev` запускает API с перезапуском при изменениях.
 - `npm run typecheck` проверяет типы.
 - `npm run build` компилирует сервер, `npm start` запускает сборку.
+
+## Интеграционные тесты
+
+После запуска PostgreSQL выполните `npm test` из server. Команда запускает 25 интеграционных проверок через node:test и tsx.
+
+[database.ts](tests/helpers/database.ts) выделяет каждому тесту собственную схему PostgreSQL, [server.ts](tests/helpers/server.ts) запускает Express на свободном порту, [fixtures.ts](tests/helpers/fixtures.ts) подготавливает аккаунты и спортивные данные. Для проверки ограничений можно использовать только соединение с БД. Команда `npm run typecheck` охватывает исходники и тесты, а `npm run build` компилирует только src.
+
+[Настройка окружения](../docs/deployment.md) [Сценарии и данные](../docs/testing.md)
