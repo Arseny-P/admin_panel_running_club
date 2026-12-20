@@ -54,10 +54,16 @@ PostgreSQL создаёт индексы для первичных ключей 
 - `npm run typecheck` проверяет типы.
 - `npm run build` компилирует сервер, `npm start` запускает сборку.
 
-## Интеграционные тесты
+## Интеграционные тесты и деморежим
 
-После запуска PostgreSQL выполните `npm test` из server. Команда запускает 25 интеграционных проверок через node:test и tsx.
+После запуска PostgreSQL из каталога server доступны три дополнительные команды.
 
-[database.ts](tests/helpers/database.ts) выделяет каждому тесту собственную схему PostgreSQL, [server.ts](tests/helpers/server.ts) запускает Express на свободном порту, [fixtures.ts](tests/helpers/fixtures.ts) подготавливает аккаунты и спортивные данные. Для проверки ограничений можно использовать только соединение с БД. Команда `npm run typecheck` охватывает исходники и тесты, а `npm run build` компилирует только src.
+| Команда | Действие |
+|---|---|
+| `npm test` | Запускает 25 интеграционных проверок через node:test и tsx |
+| `npm run seed` | Создаёт отдельную локальную базу runclub_demo, применяет миграции и загружает демонстрационные данные |
+| `npm run dev:demo` | Запускает API на обычном порту с демобазой и временным JWT-секретом |
 
-[Настройка окружения](../docs/deployment.md) [Сценарии и данные](../docs/testing.md)
+[database.ts](tests/helpers/database.ts) выделяет каждому тесту собственную схему PostgreSQL, [server.ts](tests/helpers/server.ts) запускает Express на свободном порту, [fixtures.ts](tests/helpers/fixtures.ts) подготавливает аккаунты и спортивные данные. Для проверки ограничений можно использовать только соединение с БД. Команда `npm run typecheck` охватывает исходники, тесты и наполнение, а `npm run build` компилирует только src.
+
+[Настройка окружения и демобазы](../docs/deployment.md) [Сценарии и данные](../docs/testing.md)

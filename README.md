@@ -52,9 +52,9 @@ npm run dev
 
 Откройте [интерфейс клуба](http://localhost:5173).
 
-## Тесты
+## Тесты и демонстрация
 
-Из server при запущенном PostgreSQL выполните `npm test`. [Сценарии](docs/testing.md)
+Из server при запущенном PostgreSQL выполните `npm test`. Для демонстрации задайте DEMO_PASSWORD в server/.env, затем выполните `npm run seed` и `npm run dev:demo` вместо обычного запуска API. Данные хранятся отдельно в runclub_demo. [Инструкция](docs/deployment.md) [Аккаунты и сценарии](docs/testing.md)
 
 ## Документация
 
