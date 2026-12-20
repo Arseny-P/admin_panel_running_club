@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2780 940" width="2780" height="940" text-anchor="middle" font-family="Arial, sans-serif" fill="#132f43">
+<title>Беговой клуб. Сущности, основные атрибуты и кратность связей</title>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M270 250L107 105" stroke="#637f92" stroke-width="2"/>
+<path d="M270 250L270 105" stroke="#637f92" stroke-width="2"/>
+<path d="M270 250L433 105" stroke="#637f92" stroke-width="2"/>
+<path d="M830 250L667 105" stroke="#637f92" stroke-width="2"/>
+<path d="M830 250L830 105" stroke="#637f92" stroke-width="2"/>
+<path d="M830 250L993 105" stroke="#637f92" stroke-width="2"/>
+<path d="M1390 250L1227 105" stroke="#637f92" stroke-width="2"/>
+<path d="M1390 250L1390 105" stroke="#637f92" stroke-width="2"/>
+<path d="M1390 250L1553 105" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 250L1787 105" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 250L1950 105" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 250L2113 105" stroke="#637f92" stroke-width="2"/>
+<path d="M2510 250L2347 105" stroke="#637f92" stroke-width="2"/>
+<path d="M2510 250L2510 105" stroke="#637f92" stroke-width="2"/>
+<path d="M2510 250L2673 105" stroke="#637f92" stroke-width="2"/>
+<path d="M830 710L667 855" stroke="#637f92" stroke-width="2"/>
+<path d="M830 710L830 855" stroke="#637f92" stroke-width="2"/>
+<path d="M830 710L993 855" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 710L1787 855" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 710L1950 855" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 710L2113 855" stroke="#637f92" stroke-width="2"/>
+<path d="M270 250L550 250" stroke="#637f92" stroke-width="2"/>
+<path d="M550 250L830 250" stroke="#637f92" stroke-width="2"/>
+<path d="M830 250L1110 250" stroke="#637f92" stroke-width="2"/>
+<path d="M1110 250L1390 250" stroke="#637f92" stroke-width="2"/>
+<path d="M1390 250L1670 250" stroke="#637f92" stroke-width="2"/>
+<path d="M1670 250L1950 250" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 250L2230 250" stroke="#637f92" stroke-width="2"/>
+<path d="M2230 250L2510 250" stroke="#637f92" stroke-width="2"/>
+<path d="M830 250L830 480" stroke="#637f92" stroke-width="2"/>
+<path d="M830 480L830 710" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 250L1950 480" stroke="#637f92" stroke-width="2"/>
+<path d="M1950 480L1950 710" stroke="#637f92" stroke-width="2"/>
+<path d="M830 710L1390 710" stroke="#637f92" stroke-width="2"/>
+<path d="M1390 710L1950 710" stroke="#637f92" stroke-width="2"/>
+<rect x="160" y="219" width="220" height="62" stroke="#215c91" stroke-width="2" fill="#d7eaff"/><text x="270" y="256.6666666666667" font-size="20">Заявка на вступление</text>
+<ellipse cx="107" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="107" y="110.66666666666667" font-size="17">ФИО</text>
+<ellipse cx="270" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="270" y="110.66666666666667" font-size="17">Статус</text>
+<ellipse cx="433" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="433" y="110.66666666666667" font-size="17">Время подачи</text>
+<rect x="720" y="219" width="220" height="62" stroke="#215c91" stroke-width="2" fill="#d7eaff"/><text x="830" y="256.6666666666667" font-size="20">Пользователь</text>
+<ellipse cx="667" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="667" y="110.66666666666667" font-size="17">ID</text>
+<ellipse cx="830" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="830" y="110.66666666666667" font-size="17">Email</text>
+<ellipse cx="993" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="993" y="110.66666666666667" font-size="17">Роль</text>
+<rect x="1280" y="219" width="220" height="62" stroke="#215c91" stroke-width="2" fill="#d7eaff"/><text x="1390" y="256.6666666666667" font-size="20">Спортсмен</text>
+<ellipse cx="1227" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="1227" y="110.66666666666667" font-size="17">ФИО</text>
+<ellipse cx="1390" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="1390" y="110.66666666666667" font-size="17">Пол</text>
+<ellipse cx="1553" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="1553" y="110.66666666666667" font-size="17">Вступление</text>
+<rect x="1840" y="219" width="220" height="62" stroke="#215c91" stroke-width="2" fill="#d7eaff"/><text x="1950" y="256.6666666666667" font-size="20">Регистрация</text>
+<ellipse cx="1787" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="1787" y="110.66666666666667" font-size="17">Номер</text>
+<ellipse cx="1950" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="1950" y="110.66666666666667" font-size="17">Статус</text>
+<ellipse cx="2113" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="2113" y="110.66666666666667" font-size="17">Время подачи</text>
+<rect x="2400" y="219" width="220" height="62" stroke="#215c91" stroke-width="2" fill="#d7eaff"/><text x="2510" y="256.6666666666667" font-size="20">Забег</text>
+<ellipse cx="2347" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="2347" y="110.66666666666667" font-size="17">Дата</text>
+<ellipse cx="2510" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="2510" y="110.66666666666667" font-size="17">Дистанция</text>
+<ellipse cx="2673" cy="105" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="2673" y="110.66666666666667" font-size="17">Покрытие</text>
+<rect x="720" y="679" width="220" height="62" stroke="#215c91" stroke-width="2" fill="#d7eaff"/><text x="830" y="716.6666666666666" font-size="20">Рекорд клуба</text>
+<ellipse cx="667" cy="855" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="667" y="860.6666666666666" font-size="17">Категория</text>
+<ellipse cx="830" cy="855" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="830" y="860.6666666666666" font-size="17">Время</text>
+<ellipse cx="993" cy="855" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="993" y="860.6666666666666" font-size="17">Действует</text>
+<rect x="1840" y="679" width="220" height="62" stroke="#215c91" stroke-width="2" fill="#d7eaff"/><text x="1950" y="716.6666666666666" font-size="20">Результат</text>
+<ellipse cx="1787" cy="855" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="1787" y="860.6666666666666" font-size="17">Время</text>
+<ellipse cx="1950" cy="855" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="1950" y="860.6666666666666" font-size="17">Место</text>
+<ellipse cx="2113" cy="855" rx="78" ry="28" stroke="#7198b3" stroke-width="2" fill="#f3f8fc"/><text x="2113" y="860.6666666666666" font-size="17">Сверено</text>
+<polygon points="437,250 550,199 663,250 550,301" stroke="#227561" stroke-width="2" fill="#cff5e9"/><text x="550" y="255.66666666666666" font-size="17">Подаёт</text>
+<rect x="387" y="236" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="413" y="255.33333333333334" font-size="16">0..N</text>
+<rect x="661" y="236" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="687" y="255.33333333333334" font-size="16">1</text>
+<polygon points="997,250 1110,199 1223,250 1110,301" stroke="#227561" stroke-width="2" fill="#cff5e9"/><text x="1110" y="255.66666666666666" font-size="17">Имеет профиль</text>
+<rect x="947" y="236" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="973" y="255.33333333333334" font-size="16">0..1</text>
+<rect x="1221" y="236" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="1247" y="255.33333333333334" font-size="16">0..1</text>
+<polygon points="1557,250 1670,199 1783,250 1670,301" stroke="#227561" stroke-width="2" fill="#cff5e9"/><text x="1670" y="255.66666666666666" font-size="17">Подаёт</text>
+<rect x="1507" y="236" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="1533" y="255.33333333333334" font-size="16">1</text>
+<rect x="1781" y="236" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="1807" y="255.33333333333334" font-size="16">0..N</text>
+<polygon points="2117,250 2230,199 2343,250 2230,301" stroke="#227561" stroke-width="2" fill="#cff5e9"/><text x="2230" y="255.66666666666666" font-size="17">Включает</text>
+<rect x="2067" y="236" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="2093" y="255.33333333333334" font-size="16">0..N</text>
+<rect x="2341" y="236" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="2367" y="255.33333333333334" font-size="16">1</text>
+<polygon points="717,480 830,429 943,480 830,531" stroke="#227561" stroke-width="2" fill="#cff5e9"/><text x="830" y="485.6666666666667" font-size="17">Утверждает</text>
+<rect x="804" y="312" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="830" y="331.3333333333333" font-size="16">1</text>
+<rect x="804" y="620" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="830" y="639.3333333333334" font-size="16">0..N</text>
+<polygon points="1837,480 1950,429 2063,480 1950,531" stroke="#227561" stroke-width="2" fill="#cff5e9"/><text x="1950" y="485.6666666666667" font-size="17">Имеет итог</text>
+<rect x="1924" y="312" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="1950" y="331.3333333333333" font-size="16">1</text>
+<rect x="1924" y="620" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="1950" y="639.3333333333334" font-size="16">0..1</text>
+<polygon points="1277,710 1390,659 1503,710 1390,761" stroke="#227561" stroke-width="2" fill="#cff5e9"/><text x="1390" y="715.6666666666666" font-size="17">Основан на</text>
+<rect x="947" y="696" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="973" y="715.3333333333334" font-size="16">0..N</text>
+<rect x="1781" y="696" width="52" height="28" stroke="#ffffff" stroke-width="2" fill="#ffffff"/><text x="1807" y="715.3333333333334" font-size="16">1</text>
+</svg>
